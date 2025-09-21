@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>MedPath Links</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      font-family: -apple-system, Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      background: #f7f9fc;
+    }
+    h1 { margin: 0.5em 0; }
+    p { color: #444; margin: 0.2em 0 1.5em; font-weight: 500; }
+    a {
+      display: block;
+      width: 90%;
+      max-width: 300px;
+      margin: 0.5em 0;
+      padding: 1em;
+      text-align: center;
+      background: white;
+      border: 2px solid #222;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      color: #111;
+      transition: all 0.2s;
+    }
+    a:hover { background: #222; color: white; }
+  </style>
+</head>
+<body>
+  <h1>🌿 MedPath</h1>
+  <p>Learn • Grow • Succeed</p>
+
+  <a href="https://wa.me/917561070774">📱 Chat on WhatsApp</a>
+  <a href="mailto:medpath4@gmail.com">📧 Email Me</a>
+</body>
+</html>
